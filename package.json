@@ -1,0 +1,46 @@
+{
+  "name": "agh-vision-router",
+  "version": "3.8.0",
+  "description": "Eyes for text-only agents: a provider-routed vision chain plus local pixel tools for describe, detect, ground, crop, diff, colours, OCR, tracing, long-screenshot transcription and exact pixel sampling.",
+  "license": "MIT",
+  "type": "module",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "lib",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0",
+    "node": ">=24.9.0"
+  },
+  "keywords": [
+    "vision",
+    "vision-tools",
+    "multimodal",
+    "ocr",
+    "grounding",
+    "pixel-diff",
+    "pixel-sampling",
+    "screenshot",
+    "plugin"
+  ],
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools",
+          "skills"
+        ]
+      }
+    ],
+    "provides": [
+      "tool",
+      "skills"
+    ]
+  }
+}
