@@ -1,0 +1,8 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "phase": "initializing",
+  "packageName": "agh-vision-router",
+  "canonicalId": "npm:dsh-vision-router@3.8.0",
+  "sourceDigest": "sha256:6402f213205f01806e359073a34c2b9fb913629411b1336adcfe4ce4b4206fd3",
+  "candidateDigest": "sha256:e5bb72d0acebabf34df137df458aee33e212b26a2fd9d8aec8ddf5358615da2d"
+}
